@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BovInsight - Análisis Ganadero</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>BovInsight</h1>
+    <p>Monitoreo y análisis de producción lechera</p>
+</header>
+
+<main class="container">
+
+    <div class="card">
+        <h2>Registrar Producción</h2>
+
+        <input type="text" id="animal" placeholder="Nombre del animal">
+        <input type="number" id="dia1" placeholder="Día 1 (litros)">
+        <input type="number" id="dia2" placeholder="Día 2 (litros)">
+        <input type="number" id="dia3" placeholder="Día 3 (litros)">
+
+        <button onclick="calcular()">Calcular producción</button>
+    </div>
+
+    <div class="card resultado">
+        <h2>Resultados</h2>
+        <p id="resAnimal"></p>
+        <p id="resTotal"></p>
+        <p id="resPromedio"></p>
+        <p id="resEstado"></p>
+    </div>
+
+</main>
+
+<footer>
+    <p>Proyecto académico - BovInsight</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
